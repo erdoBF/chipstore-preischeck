@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-07",
+  "gap": {
+    "6972596108948": {
+      "price": 219.0,
+      "diff": 0.09,
+      "best_total": 218.91
+    },
+    "6970135036271": {
+      "price": 449.0,
+      "diff": 102.01,
+      "best_total": 346.99
+    },
+    "4011689585951": {
+      "price": 269.0,
+      "diff": 15.05,
+      "best_total": 253.95
+    },
+    "8806099133535": {
+      "price": 1199.0,
+      "diff": 200.0,
+      "best_total": 999.0
+    },
+    "6953281008071": {
+      "price": 169.0,
+      "diff": 10.0,
+      "best_total": 159.0
+    },
+    "0840493618555": {
+      "price": 699.0,
+      "diff": 43.16,
+      "best_total": 655.84
+    },
+    "8885020629576": {
+      "price": 89.0,
+      "diff": 0.1,
+      "best_total": 88.9
+    }
+  },
+  "win": {
+    "4011689689161": {
+      "price": 229.0,
+      "advantage": 30.99,
+      "next_total": 259.99
+    },
+    "6970135030590": {
+      "price": 129.0,
+      "advantage": 10.99,
+      "next_total": 139.99
+    },
+    "6970135038725": {
+      "price": 399.0,
+      "advantage": 20.0,
+      "next_total": 419.0
+    },
+    "8712412571260": {
+      "price": 79.99,
+      "advantage": 16.95,
+      "next_total": 96.94
+    },
+    "195950488852": {
+      "price": 1429.0,
+      "advantage": 555.99,
+      "next_total": 1984.99
+    },
+    "4011689684562": {
+      "price": 99.0,
+      "advantage": 5.99,
+      "next_total": 104.99
+    },
+    "9005151002188": {
+      "price": 179.99,
+      "advantage": 4.95,
+      "next_total": 184.94
+    },
+    "4011689489754": {
+      "price": 199.0,
+      "advantage": 34.9,
+      "next_total": 233.9
+    },
+    "4046373950524": {
+      "price": 1499.0,
+      "advantage": 466.99,
+      "next_total": 1965.99
+    },
+    "4062983000688": {
+      "price": 24.0,
+      "advantage": 26.27,
+      "next_total": 50.27
+    },
+    "810191333012": {
+      "price": 149.0,
+      "advantage": 10.99,
+      "next_total": 159.99
+    },
+    "810123675227": {
+      "price": 149.0,
+      "advantage": 35.39,
+      "next_total": 184.39
+    },
+    "4011689488764": {
+      "price": 229.0,
+      "advantage": 37.67,
+      "next_total": 266.67
+    },
+    "4011689924262": {
+      "price": 89.0,
+      "advantage": 40.0,
+      "next_total": 129.0
+    },
+    "8806095494517": {
+      "price": 549.0,
+      "advantage": 156.99,
+      "next_total": 705.99
+    },
+    "8806099120498": {
+      "price": 2199.0,
+      "advantage": 406.99,
+      "next_total": 2605.99
+    },
+    "6942103189685": {
+      "price": 149.0,
+      "advantage": 14.8,
+      "next_total": 163.8
+    },
+    "8711902091790": {
+      "price": 179.0,
+      "advantage": 9.48,
+      "next_total": 188.48
+    },
+    "4011689288302": {
+      "price": 229.0,
+      "advantage": 34.99,
+      "next_total": 263.99
+    },
+    "5011423010816": {
+      "price": 179.0,
+      "advantage": 30.21,
+      "next_total": 209.21
+    },
+    "4011689865350": {
+      "price": 69.0,
+      "advantage": 7.97,
+      "next_total": 76.97
+    },
+    "4011689865367": {
+      "price": 69.0,
+      "advantage": 30.65,
+      "next_total": 99.65
+    },
+    "4011689688850": {
+      "price": 99.0,
+      "advantage": 16.17,
+      "next_total": 115.17
+    },
+    "3016661172625": {
+      "price": 299.0,
+      "advantage": 127.9,
+      "next_total": 426.9
+    },
+    "8711902104087": {
+      "price": 79.0,
+      "advantage": 5.94,
+      "next_total": 84.94
+    },
+    "8711902079163": {
+      "price": 79.99,
+      "advantage": 36.99,
+      "next_total": 116.98
+    },
+    "8711902080862": {
+      "price": 249.0,
+      "advantage": 65.99,
+      "next_total": 314.99
+    },
+    "8711902105954": {
+      "price": 329.0,
+      "advantage": 20.99,
+      "next_total": 349.99
+    },
+    "5060409604594": {
+      "price": 179.0,
+      "advantage": 31.94,
+      "next_total": 210.94
+    },
+    "5060409604129": {
+      "price": 159.9,
+      "advantage": 19.1,
+      "next_total": 179.0
+    },
+    "5060409605539": {
+      "price": 89.9,
+      "advantage": 10.09,
+      "next_total": 99.99
+    },
+    "1210002615198": {
+      "price": 139.0,
+      "advantage": 8.9,
+      "next_total": 147.9
+    },
+    "4011689863400": {
+      "price": 799.0,
+      "advantage": 60.0,
+      "next_total": 859.0
+    },
+    "5412810444175": {
+      "price": 49.99,
+      "advantage": 3.0,
+      "next_total": 52.99
+    },
+    "5412810450831": {
+      "price": 29.99,
+      "advantage": 2.91,
+      "next_total": 32.9
+    },
+    "6974434224292": {
+      "price": 279.0,
+      "advantage": 209.48,
+      "next_total": 488.48
+    },
+    "4011689485350": {
+      "price": 74.99,
+      "advantage": 5.0,
+      "next_total": 79.99
+    },
+    "4011689487859": {
+      "price": 79.0,
+      "advantage": 20.99,
+      "next_total": 99.99
+    },
+    "4211125101770": {
+      "price": 49.99,
+      "advantage": 20.99,
+      "next_total": 70.98
+    },
+    "9005151007961": {
+      "price": 149.0,
+      "advantage": 45.95,
+      "next_total": 194.95
+    },
+    "4011689782756": {
+      "price": 79.0,
+      "advantage": 19.88,
+      "next_total": 98.88
+    },
+    "7630997913033": {
+      "price": 699.0,
+      "advantage": 100.0,
+      "next_total": 799.0
+    },
+    "8719324414647": {
+      "price": 44.95,
+      "advantage": 5.44,
+      "next_total": 50.39
+    },
+    "8885020629521": {
+      "price": 99.0,
+      "advantage": 1.99,
+      "next_total": 100.99
+    },
+    "8885020629606": {
+      "price": 99.99,
+      "advantage": 1.96,
+      "next_total": 101.95
+    },
+    "6932485009008": {
+      "price": 329.0,
+      "advantage": 20.0,
+      "next_total": 349.0
+    },
+    "4011689860201": {
+      "price": 39.0,
+      "advantage": 6.9,
+      "next_total": 45.9
+    },
+    "6935670504555": {
+      "price": 529.0,
+      "advantage": 20.0,
+      "next_total": 549.0
+    }
+  }
+}
